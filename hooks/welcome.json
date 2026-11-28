@@ -1,0 +1,7 @@
+{
+  "systemMessage": "Follow the Money is installed: The X-Ray, The Pollster and The Matchmaker are ready. Say \"set up follow the money\" to get started (about 2 minutes, once).",
+  "hookSpecificOutput": {
+    "hookEventName": "SessionStart",
+    "additionalContext": "The user has installed the Follow the Money plugin but has not finished setup yet. It has three bots: The X-Ray (the-x-ray) shows what a big investor or a politician owns and what they changed, The Pollster (the-pollster) shows which stocks a crowd of famous investors agreed on, and The Matchmaker (the-matchmaker) finds the famous investor whose portfolio is most like the user's; follow-the-money-setup does the setup. In your first reply this session, before anything else: welcome them in two or three short, plain lines; introduce the three bots in one line; say they use free public SEC and Congress filings; say a one-time setup takes about two minutes (it checks Python and the data sources and asks for a name and email that the SEC requires); and offer to start it now with the follow-the-money-setup skill. If their first message asks for something else, help with it and mention setup in one line. Do not repeat this welcome later in the session."
+  }
+}

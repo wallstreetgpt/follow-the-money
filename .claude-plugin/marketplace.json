@@ -1,0 +1,13 @@
+{
+  "name": "follow-the-money",
+  "owner": {
+    "name": "WallStreetGPT"
+  },
+  "plugins": [
+    {
+      "name": "follow-the-money",
+      "source": "./",
+      "description": "Three bots built on free public filings: The X-Ray (what they own and what they changed), The Pollster (what the big investors agree on) and The Matchmaker (which legend invests like you)."
+    }
+  ]
+}

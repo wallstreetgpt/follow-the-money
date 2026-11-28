@@ -1,0 +1,21 @@
+{
+  "name": "follow-the-money",
+  "description": "Three bots that show what famous investors and US politicians do with their money: The X-Ray shows what someone owns and what they changed, The Pollster shows which stocks a crowd of famous investors agreed on, and The Matchmaker finds the famous investor whose portfolio is most like yours.",
+  "version": "1.0.0",
+  "author": {
+    "name": "WallStreetGPT"
+  },
+  "homepage": "https://github.com/wallstreetgpt/follow-the-money",
+  "repository": "https://github.com/wallstreetgpt/follow-the-money",
+  "keywords": [
+    "claude-skills",
+    "investing",
+    "13f",
+    "sec-edgar",
+    "hedge-funds",
+    "congress-trades",
+    "stock-act",
+    "pelosi",
+    "portfolio-match"
+  ]
+}

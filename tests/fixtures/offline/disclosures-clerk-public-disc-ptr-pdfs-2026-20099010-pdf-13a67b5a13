@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 1200] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1121 >>
+stream
+BT /F1 9 Tf 40 800 Td 11 TL (Clerk of the House of Representatives * Legislative Resource Center * B81 Cannon Building * Washington, DC 20515) ' (P T R) ' (Name: Hon. Jane Testmember) ' (Status: Member) ' (State/District: ZZ03) ' (ID Owner Asset Transaction Type Date Notification Date Amount Cap. Gains > $200?) ' (SP Lockheed Martin Corporation - Common Stock \(LMT\) [ST]) ' (P 09/15/2026 09/20/2026 $15,001 - $50,000) ' (F S: New) ' (SP NVIDIA Corporation - Common Stock \(NVDA\) [OP]) ' (P 09/22/2026 09/22/2026 $250,001 -) ' ($500,000) ' (F S: New) ' (D: Purchased 20 call options with a strike price of $120 and an expiration date of 1/15/2027.) ' (JPMorgan Chase & Co. - Common Stock \(JPM\) [ST]) ' (S \(partial\) 10/01/2026 10/02/2026 $1,001 - $15,000) ' (F S: New) ' (JT Coca-Cola Company \(The\) Common Stock \(KO\) [ST]) ' (S 10/05/2026 10/06/2026 $1,001 - $15,000) ' (F S: New) ' (US Treasury Bill [GS]) ' (P 10/07/2026 10/07/2026 $100,001 - $250,000) ' (F S: New) ' (* For the complete list of asset type abbreviations, please visit https://fd.house.gov/reference/asset-type-codes.aspx.) ' (I P O: No) ' ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000001415 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1485
+%%EOF
